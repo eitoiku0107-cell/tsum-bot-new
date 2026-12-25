@@ -1,3 +1,4 @@
+import os
 import discord
 from discord.ext import commands
 
@@ -10,4 +11,4 @@ bot = commands.Bot(command_prefix="!", intents=intents)
 async def on_ready():
     print(f"ログイン成功: {bot.user}")
 
-bot.run("MTU4NTg2NzY2MzQ3NTg2Nzc4MA.GJFJgD.gOzduNWgZOPeg1fIrin3-fgdcFtVC9tId52fbs")
+bot.run(os.getenv("DISCORD_TOKEN"))
